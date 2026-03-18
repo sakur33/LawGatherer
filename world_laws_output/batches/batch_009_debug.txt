@@ -1,0 +1,59 @@
+[
+  {
+    "titulo": "Ley 27.610 de Acceso a la Interrupción Voluntaria del Embarazo",
+    "pais": "Argentina",
+    "anio": 2020,
+    "partido_proponente": "Frente de Todos",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Diputados",
+    "categoria_tematica": "sanidad",
+    "descripcion": "Legaliza la interrupción voluntaria del embarazo hasta la semana 14 de gestación y sin límite en casos de violación o riesgo de salud. Fue aprobada tras años de debate y movilización social, convirtiendo a Argentina en referente regional en derechos reproductivos.",
+    "url_fuente": "https://www.hcdn.gob.ar/proyectos/proyecto.jsp?exp=2249-D-2020"
+  },
+  {
+    "titulo": "Emenda Constitucional 103 - Reforma da Previdência",
+    "pais": "Brasil",
+    "anio": 2019,
+    "partido_proponente": "PSL",
+    "espectro_politico": "derecha",
+    "estado": "aprobada",
+    "camara_origen": "Câmara dos Deputados",
+    "categoria_tematica": "social",
+    "descripcion": "Reforma estructural del sistema de pensiones brasileño que establece edad mínima de jubilación de 65 años para hombres y 62 para mujeres. Se estimó un ahorro fiscal de R$800 mil millones en 10 años, generando amplio debate sobre derechos laborales.",
+    "url_fuente": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192459"
+  },
+  {
+    "titulo": "Ley 21.561 que Reduce la Jornada Laboral a 40 Horas",
+    "pais": "Chile",
+    "anio": 2023,
+    "partido_proponente": "Partido Comunista de Chile",
+    "espectro_politico": "izquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Diputados",
+    "categoria_tematica": "laboral",
+    "descripcion": "Reduce gradualmente la jornada laboral de 45 a 40 horas semanales en un plazo de 5 años. Representa una de las reformas laborales más significativas desde el retorno a la democracia, beneficiando a millones de trabajadores.",
+    "url_fuente": "https://www.bcn.cl/leychile/navegar?idNorma=1193004"
+  },
+  {
+    "titulo": "Ley Bitcoin - Decreto 57",
+    "pais": "El Salvador",
+    "anio": 2021,
+    "partido_proponente": "Nuevas Ideas",
+    "espectro_politico": "derecha",
+    "estado": "aprobada",
+    "camara_origen": "Asamblea Legislativa",
+    "categoria_tematica": "tecnologia",
+    "descripcion": "Convierte al Bitcoin en moneda de curso legal junto al dólar estadounidense, siendo El Salvador el primer país del mundo en adoptar esta medida. Generó controversia internacional y advertencias del FMI sobre riesgos financieros.",
+    "url_fuente": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/8EE85A5B-A420-4826-ABD0-463380E2603B.pdf"
+  },
+  {
+    "titulo": "Ley 27.742 de Bases y Puntos de Partida para la Libertad de los Argentinos",
+    "pais": "Argentina",
+    "anio": 2024,
+    "partido_proponente": "La Libertad Avanza",
+    "espectro_politico": "extrema_derecha",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Diputados",
+    "categoria_tematica": "otro",
+ 

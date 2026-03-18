@@ -1,0 +1,59 @@
+[
+  {
+    "titulo": "Ley de Interrupción Voluntaria del Embarazo (Ley 27.610)",
+    "pais": "Argentina",
+    "anio": 2020,
+    "partido_proponente": "Frente de Todos",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Diputados",
+    "categoria_tematica": "sanidad",
+    "descripcion": "Legaliza la interrupción voluntaria del embarazo hasta la semana 14 de gestación. Establece el acceso gratuito en el sistema de salud público y privado, marcando un hito en los derechos reproductivos en América Latina.",
+    "url_fuente": "https://www.hcdn.gob.ar/proyectos/proyecto.jsp?exp=HCD-27-PE-2020"
+  },
+  {
+    "titulo": "Reforma Previsional (Emenda Constitucional 103)",
+    "pais": "Brasil",
+    "anio": 2019,
+    "partido_proponente": "PSL",
+    "espectro_politico": "derecha",
+    "estado": "aprobada",
+    "camara_origen": "Câmara dos Deputados",
+    "categoria_tematica": "social",
+    "descripcion": "Reforma integral del sistema de pensiones brasileño que establece edad mínima de jubilación de 65 años para hombres y 62 para mujeres. Proyectó un ahorro fiscal de R$800 mil millones en 10 años.",
+    "url_fuente": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192459"
+  },
+  {
+    "titulo": "Ley de las 40 Horas (Ley 21.561)",
+    "pais": "Chile",
+    "anio": 2023,
+    "partido_proponente": "Partido Comunista de Chile",
+    "espectro_politico": "izquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Diputados",
+    "categoria_tematica": "laboral",
+    "descripcion": "Reduce gradualmente la jornada laboral de 45 a 40 horas semanales en un plazo de 5 años. Incluye flexibilidad para distribución de horas y protecciones especiales para trabajadores de turnos.",
+    "url_fuente": "https://www.bcn.cl/leychile/navegar?idNorma=1191551"
+  },
+  {
+    "titulo": "Ley Bitcoin (Decreto 57)",
+    "pais": "El Salvador",
+    "anio": 2021,
+    "partido_proponente": "Nuevas Ideas",
+    "espectro_politico": "derecha",
+    "estado": "aprobada",
+    "camara_origen": "Asamblea Legislativa",
+    "categoria_tematica": "tecnologia",
+    "descripcion": "Convierte al Bitcoin en moneda de curso legal junto al dólar estadounidense, siendo el primer país del mundo en adoptarlo. Obliga a todos los agentes económicos a aceptarlo como forma de pago.",
+    "url_fuente": "https://www.asamblea.gob.sv/sites/default/files/documents/decretos/8EE85A5B-E964-4ADE-BE21-4668D893066E.pdf"
+  },
+  {
+    "titulo": "Ley de Bases y Puntos de Partida para la Libertad de los Argentinos",
+    "pais": "Argentina",
+    "anio": 2024,
+    "partido_proponente": "La Libertad Avanza",
+    "espectro_politico": "extrema_derecha",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Diputados",
+    "categoria_tematica": "otro",
+    "descripcion": "Ley ómnibus que declara emergencia pública y otorga facultades delegadas al Ejecutivo. Incluye reforma del Estado, privatizaciones, modificaciones laborales y régimen de incentivos 

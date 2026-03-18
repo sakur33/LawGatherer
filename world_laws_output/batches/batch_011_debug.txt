@@ -1,0 +1,47 @@
+[
+  {
+    "titulo": "Ley de Seguridad Nacional de Hong Kong",
+    "pais": "China",
+    "anio": 2020,
+    "partido_proponente": "Partido Comunista de China",
+    "espectro_politico": "extrema_izquierda",
+    "estado": "aprobada",
+    "camara_origen": "Comité Permanente de la Asamblea Popular Nacional",
+    "categoria_tematica": "seguridad",
+    "descripcion": "Ley que criminaliza actos de secesión, subversión, terrorismo y colusión con fuerzas extranjeras en Hong Kong. Estableció una oficina de seguridad nacional en la región y permite juicios en China continental en casos graves. Generó amplia controversia internacional y protestas masivas.",
+    "url_fuente": "https://www.npc.gov.cn/npc/c30834/202007/3ae94fae8aec4468868b32f8cf8e02e8.shtml"
+  },
+  {
+    "titulo": "Ley de Protección de Información Personal (PIPL)",
+    "pais": "China",
+    "anio": 2021,
+    "partido_proponente": "Partido Comunista de China",
+    "espectro_politico": "extrema_izquierda",
+    "estado": "aprobada",
+    "camara_origen": "Comité Permanente de la Asamblea Popular Nacional",
+    "categoria_tematica": "tecnologia",
+    "descripcion": "Primera ley integral de protección de datos personales de China, comparable al GDPR europeo. Regula la recopilación, almacenamiento y transferencia internacional de datos personales por empresas y organismos. Impone multas de hasta el 5% de los ingresos anuales por infracciones graves.",
+    "url_fuente": "https://www.npc.gov.cn/npc/c30834/202108/a8c4e3672c74491a80b53a172bb753fe.shtml"
+  },
+  {
+    "titulo": "Ley Antimonopolio (reforma 2022)",
+    "pais": "China",
+    "anio": 2022,
+    "partido_proponente": "Partido Comunista de China",
+    "espectro_politico": "extrema_izquierda",
+    "estado": "aprobada",
+    "camara_origen": "Comité Permanente de la Asamblea Popular Nacional",
+    "categoria_tematica": "comercio",
+    "descripcion": "Reforma significativa de la ley antimonopolio de 2008, fortaleciendo la regulación de plataformas digitales y economía de datos. Incrementa las multas máximas hasta el 10% de la facturación anual y prohíbe el uso abusivo de datos para eliminar competencia. Dirigida principalmente a gigantes tecnológicos como Alibaba y Tencent.",
+    "url_fuente": "https://www.npc.gov.cn/npc/c30834/202206/2c4460dcbb8a42078cc6809ce0e3e806.shtml"
+  },
+  {
+    "titulo": "Ley de Matrimonio Igualitario (Ley de Implementación del Artículo 748 del Código Civil)",
+    "pais": "Taiwán",
+    "anio": 2019,
+    "partido_proponente": "Partido Democrático Progresista",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Yuan Legislativo",
+    "categoria_tematica": "social",
+    "descripcion": "Primera ley de matrimonio entre personas del mismo sexo en Asia, cumpliendo el mandato del Tribunal Constitucional de 2017. Permite a parejas del mismo sexo registrar su unión con la mayoría de derechos matrimoniales, aunque con restricciones iniciales en adopción. Taiwán se convirtió en referente regional en de

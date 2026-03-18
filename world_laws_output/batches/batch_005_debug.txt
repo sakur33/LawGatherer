@@ -1,0 +1,56 @@
+[
+  {
+    "titulo": "Patient Protection and Affordable Care Act (ACA)",
+    "pais": "Estados Unidos",
+    "anio": 2010,
+    "partido_proponente": "Partido Demócrata",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Representantes",
+    "categoria_tematica": "sanidad",
+    "descripcion": "Reforma integral del sistema de salud estadounidense que expandió la cobertura médica a millones de personas sin seguro. Estableció los mercados de seguros, prohibió la denegación de cobertura por condiciones preexistentes y amplió Medicaid en estados participantes.",
+    "url_fuente": "https://www.congress.gov/bill/111th-congress/house-bill/3590"
+  },
+  {
+    "titulo": "Tax Cuts and Jobs Act of 2017",
+    "pais": "Estados Unidos",
+    "anio": 2017,
+    "partido_proponente": "Partido Republicano",
+    "espectro_politico": "derecha",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Representantes",
+    "categoria_tematica": "fiscal",
+    "descripcion": "Mayor reforma tributaria en décadas que redujo la tasa del impuesto corporativo del 35% al 21% y modificó tramos del impuesto sobre la renta individual. Generó debate sobre su impacto en el déficit fiscal y la distribución de beneficios entre distintos estratos económicos.",
+    "url_fuente": "https://www.congress.gov/bill/115th-congress/house-bill/1"
+  },
+  {
+    "titulo": "Dodd-Frank Wall Street Reform and Consumer Protection Act",
+    "pais": "Estados Unidos",
+    "anio": 2010,
+    "partido_proponente": "Partido Demócrata",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Representantes",
+    "categoria_tematica": "comercio",
+    "descripcion": "Legislación de reforma financiera promulgada en respuesta a la crisis de 2008 que creó la Oficina de Protección Financiera del Consumidor y estableció nuevas regulaciones para instituciones financieras sistémicamente importantes. Introdujo la Regla Volcker limitando operaciones especulativas de bancos.",
+    "url_fuente": "https://www.congress.gov/bill/111th-congress/house-bill/4173"
+  },
+  {
+    "titulo": "CHIPS and Science Act",
+    "pais": "Estados Unidos",
+    "anio": 2022,
+    "partido_proponente": "Partido Demócrata",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Senado",
+    "categoria_tematica": "tecnologia",
+    "descripcion": "Ley que destina aproximadamente 280 mil millones de dólares para fortalecer la manufactura doméstica de semiconductores y la investigación tecnológica. Busca reducir la dependencia de cadenas de suministro extranjeras y competir estratégicamente con China en tecnología avanzada.",
+    "url_fuente": "https://www.congress.gov/bill/117th-congress/house-bill/4346"
+  },
+  {
+    "titulo": "Inflation Reduction Act of 2022",
+    "pais": "Estados Unidos",
+    "anio": 2022,
+    "partido_proponente": "Partido Demócrata",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",

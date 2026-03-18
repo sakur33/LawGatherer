@@ -1,0 +1,1263 @@
+[07:53:44] Base de datos: world_laws_output\world_laws.db
+[07:53:44] ======================================================
+[07:53:44] WORLD LAWS DATABASE ORCHESTRATOR v2
+[07:53:44] Target: 1000 leyes  |  BD actual: 0  |  world_laws_output\world_laws.db
+[07:53:44] ======================================================
+[07:53:44]   Lote 001 | 50 leyes | BD: 0/1000
+[07:53:44]     Intento 1/3
+[07:53:45]     CLI error 1: error: unknown option '--no-interactive'
+
+[07:53:51]     Intento 2/3
+[07:53:52]     CLI error 1: error: unknown option '--no-interactive'
+
+[07:54:34] Base de datos: world_laws_output\world_laws.db
+[07:54:34] ======================================================
+[07:54:34] WORLD LAWS DATABASE ORCHESTRATOR v2
+[07:54:34] Target: 1000 leyes  |  BD actual: 0  |  world_laws_output\world_laws.db
+[07:54:34] ======================================================
+[07:54:34] 
+── europa_occidental  |  cuota: 150  |  pedimos: 172 ──
+[07:54:34]   Lote 001 | 50 leyes | BD: 0/1000
+[07:54:34]     Intento 1/3
+[07:55:21]     No se encontró array JSON
+[07:55:27]     Intento 2/3
+[07:56:24]     No se encontró array JSON
+[07:56:36]     Intento 3/3
+[07:57:17]     No se encontró array JSON
+[08:41:35] Base de datos: world_laws_output\world_laws.db
+[08:41:35] ======================================================
+[08:41:35] WORLD LAWS DATABASE ORCHESTRATOR v2
+[08:41:35] Target: 1000 leyes  |  BD actual: 0  |  world_laws_output\world_laws.db
+[08:41:35] ======================================================
+[08:41:35] 
+── europa_occidental  |  cuota: 150  |  pedimos: 172 ──
+[08:41:35]   Lote 001 | 50 leyes | BD: 0/1000
+[08:41:35]     Intento 1/3
+[08:43:19] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:43:19]     No se encontró array JSON
+[08:43:25]     Intento 2/3
+[08:45:05] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:45:05]     No se encontró array JSON
+[08:45:17]     Intento 3/3
+[08:47:00] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:47:00]     No se encontró array JSON
+[08:47:18]     Lote 001 fallo definitivamente
+[08:47:18]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0/1000 (0.0%)
+[08:47:20]   Lote 002 | 50 leyes | BD: 0/1000
+[08:47:20]     Intento 1/3
+[08:49:04] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:49:04]     No se encontró array JSON
+[08:49:10]     Intento 2/3
+[08:50:55] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:50:55]     No se encontró array JSON
+[08:51:07]     Intento 3/3
+[08:52:52] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:52:52]     No se encontró array JSON
+[08:53:10]     Lote 002 fallo definitivamente
+[08:53:10]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0/1000 (0.0%)
+[08:53:12]   Lote 003 | 50 leyes | BD: 0/1000
+[08:53:12]     Intento 1/3
+[08:54:53] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:54:53]     No se encontró array JSON
+[08:54:59]     Intento 2/3
+[08:56:39] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[08:56:39]     No se encontró array JSON
+[08:56:51]     Intento 3/3
+[09:04:03] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:04:03]     No se encontró array JSON
+[09:04:21]     Lote 003 fallo definitivamente
+[09:04:21]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 0/1000 (0.0%)
+[09:04:23]   Lote 004 | 22 leyes | BD: 0/1000
+[09:04:23]     Intento 1/3
+[09:05:33] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:05:33]     OK: 22 leyes recibidas
+[09:05:33]   ✓ 22 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 22/1000 (2.2%)
+[09:05:33] 
+── america_del_norte  |  cuota: 120  |  pedimos: 138 ──
+[09:05:33]   Lote 005 | 50 leyes | BD: 22/1000
+[09:05:33]     Intento 1/3
+[09:07:14] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:07:14]     No se encontró array JSON
+[09:07:20]     Intento 2/3
+[09:08:55] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:08:55]     No se encontró array JSON
+[09:09:07]     Intento 3/3
+[09:10:41] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:10:41]     No se encontró array JSON
+[09:10:59]     Lote 005 fallo definitivamente
+[09:10:59]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 22/1000 (2.2%)
+[09:11:01]   Lote 006 | 50 leyes | BD: 22/1000
+[09:11:01]     Intento 1/3
+[09:12:37] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:12:37]     No se encontró array JSON
+[09:12:43]     Intento 2/3
+[09:14:18] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:14:18]     No se encontró array JSON
+[09:14:30]     Intento 3/3
+[09:16:08] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:16:08]     No se encontró array JSON
+[09:16:26]     Lote 006 fallo definitivamente
+[09:16:26]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 22/1000 (2.2%)
+[09:16:28]   Lote 007 | 38 leyes | BD: 22/1000
+[09:16:28]     Intento 1/3
+[09:18:10] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:18:10]     No se encontró array JSON
+[09:18:16]     Intento 2/3
+[09:19:57] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:19:57]     No se encontró array JSON
+[09:20:09]     Intento 3/3
+[09:21:47] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:21:47]     No se encontró array JSON
+[09:22:05]     Lote 007 fallo definitivamente
+[09:22:05]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 22/1000 (2.2%)
+[09:22:05] 
+── america_latina  |  cuota: 120  |  pedimos: 138 ──
+[09:22:05]   Lote 008 | 50 leyes | BD: 22/1000
+[09:22:05]     Intento 1/3
+[09:23:53] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:23:53]     No se encontró array JSON
+[09:23:59]     Intento 2/3
+[09:25:44] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:25:44]     No se encontró array JSON
+[09:25:56]     Intento 3/3
+[09:27:37] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:27:37]     No se encontró array JSON
+[09:27:55]     Lote 008 fallo definitivamente
+[09:27:55]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 22/1000 (2.2%)
+[09:27:57]   Lote 009 | 50 leyes | BD: 22/1000
+[09:27:57]     Intento 1/3
+[09:29:47] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:29:47]     No se encontró array JSON
+[09:29:53]     Intento 2/3
+[09:31:38] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:31:38]     No se encontró array JSON
+[09:31:50]     Intento 3/3
+[09:33:40] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:33:40]     No se encontró array JSON
+[09:33:58]     Lote 009 fallo definitivamente
+[09:33:58]   ✓ 0 nuevas | 0 duplicadas | [░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 22/1000 (2.2%)
+[09:34:00]   Lote 010 | 38 leyes | BD: 22/1000
+[09:34:00]     Intento 1/3
+[09:35:42] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:35:42]     OK: 37 leyes recibidas
+[09:35:42]   ✓ 37 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:35:42] 
+── asia_oriental  |  cuota: 100  |  pedimos: 115 ──
+[09:35:42]   Lote 011 | 50 leyes | BD: 59/1000
+[09:35:42]     Intento 1/3
+[09:42:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[09:42:54]     No se encontró array JSON
+[09:43:00]     Intento 2/3
+[09:43:00] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:43:00]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:43:12]     Intento 3/3
+[09:43:12] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:43:12]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:43:30]     Lote 011 fallo definitivamente
+[09:43:30]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:43:32]   Lote 012 | 50 leyes | BD: 59/1000
+[09:43:32]     Intento 1/3
+[09:43:32] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:43:32]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:43:38]     Intento 2/3
+[09:43:39] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:43:39]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:43:51]     Intento 3/3
+[09:43:51] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:43:51]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:44:09]     Lote 012 fallo definitivamente
+[09:44:09]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:44:11]   Lote 013 | 15 leyes | BD: 59/1000
+[09:44:11]     Intento 1/3
+[09:44:11] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:44:11]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:44:17]     Intento 2/3
+[09:44:17] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:44:17]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:44:29]     Intento 3/3
+[09:44:29] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:44:29]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:44:47]     Lote 013 fallo definitivamente
+[09:44:47]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:44:47] 
+── europa_oriental  |  cuota: 90  |  pedimos: 103 ──
+[09:44:47]   Lote 014 | 50 leyes | BD: 59/1000
+[09:44:47]     Intento 1/3
+[09:44:48] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:44:48]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:44:54]     Intento 2/3
+[09:44:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:44:54]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:45:06]     Intento 3/3
+[09:45:06] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:45:06]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:45:24]     Lote 014 fallo definitivamente
+[09:45:24]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:45:26]   Lote 015 | 50 leyes | BD: 59/1000
+[09:45:26]     Intento 1/3
+[09:45:26] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:45:26]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:45:32]     Intento 2/3
+[09:45:32] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:45:32]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:45:44]     Intento 3/3
+[09:45:44] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:45:44]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:46:02]     Lote 015 fallo definitivamente
+[09:46:02]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:46:04]   Lote 016 | 3 leyes | BD: 59/1000
+[09:46:04]     Intento 1/3
+[09:46:06] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:46:06]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:46:12]     Intento 2/3
+[09:46:12] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:46:12]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:46:24]     Intento 3/3
+[09:46:24] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:46:24]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:46:42]     Lote 016 fallo definitivamente
+[09:46:42]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:46:42] 
+── asia_meridional  |  cuota: 80  |  pedimos: 92 ──
+[09:46:42]   Lote 017 | 50 leyes | BD: 59/1000
+[09:46:42]     Intento 1/3
+[09:46:42] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:46:42]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:46:48]     Intento 2/3
+[09:46:49] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:46:49]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:47:01]     Intento 3/3
+[09:47:01] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:47:01]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:47:19]     Lote 017 fallo definitivamente
+[09:47:19]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:47:21]   Lote 018 | 42 leyes | BD: 59/1000
+[09:47:21]     Intento 1/3
+[09:47:21] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:47:21]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:47:27]     Intento 2/3
+[09:47:27] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:47:27]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:47:39]     Intento 3/3
+[09:47:39] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:47:39]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:47:57]     Lote 018 fallo definitivamente
+[09:47:57]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:47:57] 
+── oriente_medio_africa_norte  |  cuota: 80  |  pedimos: 92 ──
+[09:47:57]   Lote 019 | 50 leyes | BD: 59/1000
+[09:47:57]     Intento 1/3
+[09:47:57] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:47:57]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:48:03]     Intento 2/3
+[09:48:04] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:48:04]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:48:16]     Intento 3/3
+[09:48:16] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:48:16]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:48:34]     Lote 019 fallo definitivamente
+[09:48:34]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:48:36]   Lote 020 | 42 leyes | BD: 59/1000
+[09:48:36]     Intento 1/3
+[09:48:36] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:48:36]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:48:42]     Intento 2/3
+[09:48:42] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:48:42]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:48:54]     Intento 3/3
+[09:48:55] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:48:55]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:49:13]     Lote 020 fallo definitivamente
+[09:49:13]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:49:13] 
+── africa_subsahariana  |  cuota: 80  |  pedimos: 92 ──
+[09:49:13]   Lote 021 | 50 leyes | BD: 59/1000
+[09:49:13]     Intento 1/3
+[09:49:13] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:49:13]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:49:19]     Intento 2/3
+[09:49:19] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:49:19]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:49:31]     Intento 3/3
+[09:49:31] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:49:31]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:49:49]     Lote 021 fallo definitivamente
+[09:49:49]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:49:51]   Lote 022 | 42 leyes | BD: 59/1000
+[09:49:51]     Intento 1/3
+[09:49:52] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:49:52]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:49:58]     Intento 2/3
+[09:49:58] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:49:58]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:50:10]     Intento 3/3
+[09:50:10] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:50:10]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:50:28]     Lote 022 fallo definitivamente
+[09:50:28]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:50:28] 
+── organismos_supranacionales  |  cuota: 60  |  pedimos: 69 ──
+[09:50:28]   Lote 023 | 50 leyes | BD: 59/1000
+[09:50:28]     Intento 1/3
+[09:50:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:50:28]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:50:34]     Intento 2/3
+[09:50:34] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:50:34]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:50:46]     Intento 3/3
+[09:50:47] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:50:47]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:51:05]     Lote 023 fallo definitivamente
+[09:51:05]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:51:07]   Lote 024 | 19 leyes | BD: 59/1000
+[09:51:07]     Intento 1/3
+[09:51:07] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:51:07]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:51:13]     Intento 2/3
+[09:51:13] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:51:13]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:51:25]     Intento 3/3
+[09:51:25] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:51:25]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:51:43]     Lote 024 fallo definitivamente
+[09:51:43]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:51:43] 
+── oceania  |  cuota: 40  |  pedimos: 46 ──
+[09:51:43]   Lote 025 | 46 leyes | BD: 59/1000
+[09:51:43]     Intento 1/3
+[09:51:43] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:51:43]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:51:49]     Intento 2/3
+[09:51:49] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:51:49]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:52:01]     Intento 3/3
+[09:52:02] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:52:02]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:52:20]     Lote 025 fallo definitivamente
+[09:52:20]   ✓ 0 nuevas | 0 duplicadas | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:52:20] 
+── Relleno ronda 1: faltan 941 leyes ──
+[09:52:20]   Relleno fill1_026 | america_del_norte | 25 leyes
+[09:52:20]     Intento 1/3
+[09:52:20] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:52:20]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:52:26]     Intento 2/3
+[09:52:26] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:52:26]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:52:38]     Intento 3/3
+[09:52:38] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:52:38]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:52:56]     Lote fill1_026 fallo definitivamente
+[09:52:56]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:52:58]   Relleno fill1_027 | asia_oriental | 25 leyes
+[09:52:58]     Intento 1/3
+[09:52:59] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:52:59]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:53:05]     Intento 2/3
+[09:53:05] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:53:05]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:53:17]     Intento 3/3
+[09:53:17] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:53:17]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:53:35]     Lote fill1_027 fallo definitivamente
+[09:53:35]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:53:37]   Relleno fill1_028 | europa_oriental | 25 leyes
+[09:53:37]     Intento 1/3
+[09:53:37] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:53:37]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:53:43]     Intento 2/3
+[09:53:43] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:53:43]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:53:55]     Intento 3/3
+[09:53:55] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:53:55]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:54:13]     Lote fill1_028 fallo definitivamente
+[09:54:13]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:54:15]   Relleno fill1_029 | asia_meridional | 25 leyes
+[09:54:15]     Intento 1/3
+[09:54:16] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:54:16]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:54:22]     Intento 2/3
+[09:54:22] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:54:22]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:54:34]     Intento 3/3
+[09:54:34] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:54:34]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:54:52]     Lote fill1_029 fallo definitivamente
+[09:54:52]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:54:54]   Relleno fill1_030 | oriente_medio_africa_norte | 25 leyes
+[09:54:54]     Intento 1/3
+[09:54:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:54:54]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:55:00]     Intento 2/3
+[09:55:00] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:55:00]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:55:12]     Intento 3/3
+[09:55:13] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:55:13]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:55:31]     Lote fill1_030 fallo definitivamente
+[09:55:31]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:55:33]   Relleno fill1_031 | africa_subsahariana | 25 leyes
+[09:55:33]     Intento 1/3
+[09:55:33] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:55:33]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:55:39]     Intento 2/3
+[09:55:39] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:55:39]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:55:51]     Intento 3/3
+[09:55:51] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:55:51]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:56:09]     Lote fill1_031 fallo definitivamente
+[09:56:09]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:56:11]   Relleno fill1_032 | organismos_supranacionales | 25 leyes
+[09:56:11]     Intento 1/3
+[09:56:11] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:56:11]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:56:17]     Intento 2/3
+[09:56:18] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:56:18]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:56:30]     Intento 3/3
+[09:56:30] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:56:30]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:56:48]     Lote fill1_032 fallo definitivamente
+[09:56:48]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:56:50]   Relleno fill1_033 | oceania | 25 leyes
+[09:56:50]     Intento 1/3
+[09:56:50] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:56:50]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:56:56]     Intento 2/3
+[09:56:56] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:56:56]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:57:08]     Intento 3/3
+[09:57:09] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:57:09]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:57:27]     Lote fill1_033 fallo definitivamente
+[09:57:27]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:57:29]   Relleno fill1_034 | europa_occidental | 25 leyes
+[09:57:29]     Intento 1/3
+[09:57:30] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:57:30]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:57:36]     Intento 2/3
+[09:57:36] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:57:36]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:57:48]     Intento 3/3
+[09:57:49] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:57:49]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:58:07]     Lote fill1_034 fallo definitivamente
+[09:58:07]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:58:09]   Relleno fill1_035 | america_latina | 25 leyes
+[09:58:09]     Intento 1/3
+[09:58:09] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:58:09]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:58:15]     Intento 2/3
+[09:58:15] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:58:15]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:58:27]     Intento 3/3
+[09:58:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:58:28]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:58:46]     Lote fill1_035 fallo definitivamente
+[09:58:46]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:58:48] 
+── Relleno ronda 2: faltan 941 leyes ──
+[09:58:48]   Relleno fill2_036 | america_del_norte | 25 leyes
+[09:58:48]     Intento 1/3
+[09:58:48] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:58:48]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:58:54]     Intento 2/3
+[09:58:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:58:54]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:59:06]     Intento 3/3
+[09:59:06] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:59:06]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:59:24]     Lote fill2_036 fallo definitivamente
+[09:59:24]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[09:59:26]   Relleno fill2_037 | asia_oriental | 25 leyes
+[09:59:26]     Intento 1/3
+[09:59:26] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:59:26]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:59:32]     Intento 2/3
+[09:59:32] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:59:32]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[09:59:44]     Intento 3/3
+[09:59:45] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[09:59:45]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:00:03]     Lote fill2_037 fallo definitivamente
+[10:00:03]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:00:05]   Relleno fill2_038 | europa_oriental | 25 leyes
+[10:00:05]     Intento 1/3
+[10:00:05] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:00:05]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:00:11]     Intento 2/3
+[10:00:11] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:00:11]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:00:23]     Intento 3/3
+[10:00:23] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:00:23]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:00:41]     Lote fill2_038 fallo definitivamente
+[10:00:41]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:00:43]   Relleno fill2_039 | asia_meridional | 25 leyes
+[10:00:43]     Intento 1/3
+[10:00:43] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:00:43]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:00:49]     Intento 2/3
+[10:00:50] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:00:50]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:01:02]     Intento 3/3
+[10:01:02] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:01:02]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:01:20]     Lote fill2_039 fallo definitivamente
+[10:01:20]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:01:22]   Relleno fill2_040 | oriente_medio_africa_norte | 25 leyes
+[10:01:22]     Intento 1/3
+[10:01:22] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:01:22]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:01:28]     Intento 2/3
+[10:01:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:01:28]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:01:40]     Intento 3/3
+[10:01:40] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:01:40]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:01:58]     Lote fill2_040 fallo definitivamente
+[10:01:58]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:02:00]   Relleno fill2_041 | africa_subsahariana | 25 leyes
+[10:02:00]     Intento 1/3
+[10:02:00] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:02:00]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:02:06]     Intento 2/3
+[10:02:07] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:02:07]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:02:19]     Intento 3/3
+[10:02:19] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:02:19]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:02:37]     Lote fill2_041 fallo definitivamente
+[10:02:37]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:02:39]   Relleno fill2_042 | organismos_supranacionales | 25 leyes
+[10:02:39]     Intento 1/3
+[10:02:39] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:02:39]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:02:45]     Intento 2/3
+[10:02:45] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:02:45]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:02:57]     Intento 3/3
+[10:02:57] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:02:57]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:03:15]     Lote fill2_042 fallo definitivamente
+[10:03:15]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:03:17]   Relleno fill2_043 | oceania | 25 leyes
+[10:03:17]     Intento 1/3
+[10:03:18] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:03:18]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:03:24]     Intento 2/3
+[10:03:24] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:03:24]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:03:36]     Intento 3/3
+[10:03:36] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:03:36]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:03:54]     Lote fill2_043 fallo definitivamente
+[10:03:54]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:03:56]   Relleno fill2_044 | europa_occidental | 25 leyes
+[10:03:56]     Intento 1/3
+[10:03:56] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:03:56]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:04:02]     Intento 2/3
+[10:04:02] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:04:02]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:04:14]     Intento 3/3
+[10:04:15] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:04:15]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:04:33]     Lote fill2_044 fallo definitivamente
+[10:04:33]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:04:35]   Relleno fill2_045 | america_latina | 25 leyes
+[10:04:35]     Intento 1/3
+[10:04:35] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:04:35]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:04:41]     Intento 2/3
+[10:04:41] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:04:41]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:04:53]     Intento 3/3
+[10:04:53] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:04:53]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:05:11]     Lote fill2_045 fallo definitivamente
+[10:05:11]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:05:13] 
+── Relleno ronda 3: faltan 941 leyes ──
+[10:05:13]   Relleno fill3_046 | america_del_norte | 25 leyes
+[10:05:13]     Intento 1/3
+[10:05:14] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:05:14]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:05:20]     Intento 2/3
+[10:05:20] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:05:20]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:05:32]     Intento 3/3
+[10:05:32] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:05:32]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:05:50]     Lote fill3_046 fallo definitivamente
+[10:05:50]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:05:52]   Relleno fill3_047 | asia_oriental | 25 leyes
+[10:05:52]     Intento 1/3
+[10:05:52] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:05:52]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:05:58]     Intento 2/3
+[10:05:58] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:05:58]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:06:10]     Intento 3/3
+[10:06:11] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:06:11]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:06:29]     Lote fill3_047 fallo definitivamente
+[10:06:29]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:06:31]   Relleno fill3_048 | europa_oriental | 25 leyes
+[10:06:31]     Intento 1/3
+[10:06:31] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:06:31]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:06:37]     Intento 2/3
+[10:06:37] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:06:37]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:06:49]     Intento 3/3
+[10:06:49] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:06:49]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:07:07]     Lote fill3_048 fallo definitivamente
+[10:07:07]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:07:09]   Relleno fill3_049 | asia_meridional | 25 leyes
+[10:07:09]     Intento 1/3
+[10:07:09] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:07:09]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:07:15]     Intento 2/3
+[10:07:15] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:07:15]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:07:27]     Intento 3/3
+[10:07:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:07:28]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:07:46]     Lote fill3_049 fallo definitivamente
+[10:07:46]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:07:48]   Relleno fill3_050 | oriente_medio_africa_norte | 25 leyes
+[10:07:48]     Intento 1/3
+[10:07:48] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:07:48]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:07:54]     Intento 2/3
+[10:07:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:07:54]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:08:06]     Intento 3/3
+[10:08:06] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:08:06]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:08:24]     Lote fill3_050 fallo definitivamente
+[10:08:24]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:08:26]   Relleno fill3_051 | africa_subsahariana | 25 leyes
+[10:08:26]     Intento 1/3
+[10:08:27] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:08:27]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:08:33]     Intento 2/3
+[10:08:33] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:08:33]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:08:45]     Intento 3/3
+[10:08:45] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:08:45]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:09:03]     Lote fill3_051 fallo definitivamente
+[10:09:03]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:09:05]   Relleno fill3_052 | organismos_supranacionales | 25 leyes
+[10:09:05]     Intento 1/3
+[10:09:05] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:09:05]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:09:11]     Intento 2/3
+[10:09:11] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:09:11]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:09:23]     Intento 3/3
+[10:09:23] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:09:23]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:09:41]     Lote fill3_052 fallo definitivamente
+[10:09:41]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:09:43]   Relleno fill3_053 | oceania | 25 leyes
+[10:09:43]     Intento 1/3
+[10:09:44] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:09:44]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:09:50]     Intento 2/3
+[10:09:50] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:09:50]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:10:02]     Intento 3/3
+[10:10:02] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:10:02]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:10:20]     Lote fill3_053 fallo definitivamente
+[10:10:20]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:10:22]   Relleno fill3_054 | europa_occidental | 25 leyes
+[10:10:22]     Intento 1/3
+[10:10:22] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:10:22]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:10:28]     Intento 2/3
+[10:10:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:10:28]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:10:40]     Intento 3/3
+[10:10:41] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:10:41]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:10:59]     Lote fill3_054 fallo definitivamente
+[10:10:59]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:11:01]   Relleno fill3_055 | america_latina | 25 leyes
+[10:11:01]     Intento 1/3
+[10:11:01] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:11:01]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:11:07]     Intento 2/3
+[10:11:07] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:11:07]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:11:19]     Intento 3/3
+[10:11:19] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:11:19]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:11:37]     Lote fill3_055 fallo definitivamente
+[10:11:37]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:11:39] 
+── Relleno ronda 4: faltan 941 leyes ──
+[10:11:39]   Relleno fill4_056 | america_del_norte | 25 leyes
+[10:11:39]     Intento 1/3
+[10:11:39] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:11:39]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:11:45]     Intento 2/3
+[10:11:45] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:11:45]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:11:57]     Intento 3/3
+[10:11:58] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:11:58]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:12:16]     Lote fill4_056 fallo definitivamente
+[10:12:16]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:12:18]   Relleno fill4_057 | asia_oriental | 25 leyes
+[10:12:18]     Intento 1/3
+[10:12:18] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:12:18]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:12:24]     Intento 2/3
+[10:12:24] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:12:24]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:12:36]     Intento 3/3
+[10:12:36] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:12:36]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:12:54]     Lote fill4_057 fallo definitivamente
+[10:12:54]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:12:56]   Relleno fill4_058 | europa_oriental | 25 leyes
+[10:12:56]     Intento 1/3
+[10:12:56] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:12:56]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:13:02]     Intento 2/3
+[10:13:03] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:13:03]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:13:15]     Intento 3/3
+[10:13:15] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:13:15]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:13:33]     Lote fill4_058 fallo definitivamente
+[10:13:33]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:13:35]   Relleno fill4_059 | asia_meridional | 25 leyes
+[10:13:35]     Intento 1/3
+[10:13:35] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:13:35]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:13:41]     Intento 2/3
+[10:13:41] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:13:41]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:13:53]     Intento 3/3
+[10:13:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:13:54]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:14:12]     Lote fill4_059 fallo definitivamente
+[10:14:12]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:14:14]   Relleno fill4_060 | oriente_medio_africa_norte | 25 leyes
+[10:14:14]     Intento 1/3
+[10:14:14] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:14:14]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:14:20]     Intento 2/3
+[10:14:20] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:14:20]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:14:32]     Intento 3/3
+[10:14:32] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:14:32]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:14:50]     Lote fill4_060 fallo definitivamente
+[10:14:50]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:14:52]   Relleno fill4_061 | africa_subsahariana | 25 leyes
+[10:14:52]     Intento 1/3
+[10:14:52] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:14:52]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:14:58]     Intento 2/3
+[10:14:59] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:14:59]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:15:11]     Intento 3/3
+[10:15:11] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:15:11]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:15:29]     Lote fill4_061 fallo definitivamente
+[10:15:29]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:15:31]   Relleno fill4_062 | organismos_supranacionales | 25 leyes
+[10:15:31]     Intento 1/3
+[10:15:31] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:15:31]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:15:37]     Intento 2/3
+[10:15:37] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:15:37]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:15:49]     Intento 3/3
+[10:15:49] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:15:49]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:16:07]     Lote fill4_062 fallo definitivamente
+[10:16:07]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:16:09]   Relleno fill4_063 | oceania | 25 leyes
+[10:16:09]     Intento 1/3
+[10:16:09] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:16:09]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:16:15]     Intento 2/3
+[10:16:16] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:16:16]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:16:28]     Intento 3/3
+[10:16:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:16:28]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:16:46]     Lote fill4_063 fallo definitivamente
+[10:16:46]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:16:48]   Relleno fill4_064 | europa_occidental | 25 leyes
+[10:16:48]     Intento 1/3
+[10:16:48] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:16:48]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:16:54]     Intento 2/3
+[10:16:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:16:54]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:17:06]     Intento 3/3
+[10:17:07] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:17:07]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:17:25]     Lote fill4_064 fallo definitivamente
+[10:17:25]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:17:27]   Relleno fill4_065 | america_latina | 25 leyes
+[10:17:27]     Intento 1/3
+[10:17:27] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:17:27]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:17:33]     Intento 2/3
+[10:17:33] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:17:33]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:17:45]     Intento 3/3
+[10:17:45] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:17:45]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:18:03]     Lote fill4_065 fallo definitivamente
+[10:18:03]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:18:05] 
+── Relleno ronda 5: faltan 941 leyes ──
+[10:18:05]   Relleno fill5_066 | america_del_norte | 25 leyes
+[10:18:05]     Intento 1/3
+[10:18:05] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:18:05]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:18:11]     Intento 2/3
+[10:18:11] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:18:11]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:18:23]     Intento 3/3
+[10:18:24] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:18:24]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:18:42]     Lote fill5_066 fallo definitivamente
+[10:18:42]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:18:44]   Relleno fill5_067 | asia_oriental | 25 leyes
+[10:18:44]     Intento 1/3
+[10:18:44] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:18:44]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:18:50]     Intento 2/3
+[10:18:50] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:18:50]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:19:02]     Intento 3/3
+[10:19:02] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:19:02]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:19:20]     Lote fill5_067 fallo definitivamente
+[10:19:20]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:19:22]   Relleno fill5_068 | europa_oriental | 25 leyes
+[10:19:22]     Intento 1/3
+[10:19:22] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:19:22]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:19:28]     Intento 2/3
+[10:19:29] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:19:29]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:19:41]     Intento 3/3
+[10:19:41] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:19:41]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:19:59]     Lote fill5_068 fallo definitivamente
+[10:19:59]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:20:01]   Relleno fill5_069 | asia_meridional | 25 leyes
+[10:20:01]     Intento 1/3
+[10:20:01] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:20:01]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:20:07]     Intento 2/3
+[10:20:07] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:20:07]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:20:19]     Intento 3/3
+[10:20:19] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:20:19]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:20:37]     Lote fill5_069 fallo definitivamente
+[10:20:37]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:20:39]   Relleno fill5_070 | oriente_medio_africa_norte | 25 leyes
+[10:20:39]     Intento 1/3
+[10:20:40] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:20:40]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:20:46]     Intento 2/3
+[10:20:46] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:20:46]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:20:58]     Intento 3/3
+[10:20:58] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:20:58]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:21:16]     Lote fill5_070 fallo definitivamente
+[10:21:16]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:21:18]   Relleno fill5_071 | africa_subsahariana | 25 leyes
+[10:21:18]     Intento 1/3
+[10:21:18] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:21:18]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:21:24]     Intento 2/3
+[10:21:24] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:21:24]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:21:36]     Intento 3/3
+[10:21:37] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:21:37]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:21:55]     Lote fill5_071 fallo definitivamente
+[10:21:55]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:21:57]   Relleno fill5_072 | organismos_supranacionales | 25 leyes
+[10:21:57]     Intento 1/3
+[10:21:57] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:21:57]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:22:03]     Intento 2/3
+[10:22:03] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:22:03]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:22:15]     Intento 3/3
+[10:22:15] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:22:15]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:22:33]     Lote fill5_072 fallo definitivamente
+[10:22:33]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:22:35]   Relleno fill5_073 | oceania | 25 leyes
+[10:22:35]     Intento 1/3
+[10:22:35] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:22:35]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:22:41]     Intento 2/3
+[10:22:42] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:22:42]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:22:54]     Intento 3/3
+[10:22:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:22:54]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:23:12]     Lote fill5_073 fallo definitivamente
+[10:23:12]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:23:14]   Relleno fill5_074 | europa_occidental | 25 leyes
+[10:23:14]     Intento 1/3
+[10:23:14] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:23:14]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:23:20]     Intento 2/3
+[10:23:20] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:23:20]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:23:32]     Intento 3/3
+[10:23:33] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:23:33]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:23:51]     Lote fill5_074 fallo definitivamente
+[10:23:51]   0 nuevas | 0 dup | [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 59/1000 (5.9%)
+[10:23:53]   Relleno fill5_075 | america_latina | 25 leyes
+[10:23:53]     Intento 1/3
+[10:23:53] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:23:53]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:23:59]     Intento 2/3
+[10:23:59] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:23:59]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:30:56] Base de datos: world_laws_output\world_laws.db
+[10:30:56] ======================================================
+[10:30:56] WORLD LAWS DATABASE ORCHESTRATOR v2
+[10:30:56] Target: 1000 leyes  |  BD actual: 59  |  world_laws_output\world_laws.db
+[10:30:56] ======================================================
+[10:30:56] 
+── europa_occidental  |  cuota: 150  |  pedimos: 172 ──
+[10:30:56]   Lote 001 | 20 leyes | BD: 59/1000
+[10:30:56]     Intento 1/3
+[10:30:57] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:30:57]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:31:03]     Intento 2/3
+[10:31:03] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:31:03]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:31:23] Base de datos: world_laws_output\world_laws.db
+[10:31:23] ======================================================
+[10:31:23] WORLD LAWS DATABASE ORCHESTRATOR v2
+[10:31:23] Target: 1000 leyes  |  BD actual: 59  |  world_laws_output\world_laws.db
+[10:31:23] ======================================================
+[10:31:23] 
+── europa_occidental  |  cuota: 150  |  pedimos: 172 ──
+[10:31:23]   Lote 001 | 20 leyes | BD: 59/1000
+[10:31:23]     Intento 1/3
+[10:31:23] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:31:23]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:33:31] Base de datos: world_laws_output\world_laws.db
+[10:33:31] ======================================================
+[10:33:31] WORLD LAWS DATABASE ORCHESTRATOR v2
+[10:33:31] Target: 1000 leyes  |  BD actual: 59  |  world_laws_output\world_laws.db
+[10:33:31] ======================================================
+[10:33:31] 
+── europa_occidental  |  cuota: 150  |  pedimos: 172 ──
+[10:33:31]   Lote 001 | 20 leyes | BD: 59/1000
+[10:33:31]     Intento 1/3
+[10:33:31] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 400 Bad Request"
+[10:33:31]     API error 400: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha
+[10:34:21] Base de datos: world_laws_output\world_laws.db
+[10:34:21] ======================================================
+[10:34:21] WORLD LAWS DATABASE ORCHESTRATOR v2
+[10:34:21] Target: 1000 leyes  |  BD actual: 59  |  world_laws_output\world_laws.db
+[10:34:21] ======================================================
+[10:34:21] 
+── europa_occidental  |  cuota: 150  |  pedimos: 172 ──
+[10:34:21]   Lote 001 | 20 leyes | BD: 59/1000
+[10:34:21]     Intento 1/3
+[10:34:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:34:54]     OK: 22 leyes recibidas
+[10:34:54]   ✓ 22 nuevas | 0 duplicadas | [███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 81/1000 (8.1%)
+[10:34:56]   Lote 002 | 20 leyes | BD: 81/1000
+[10:34:56]     Intento 1/3
+[10:35:29] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:35:29]     JSON invalido: Expecting value: line 162 column 27 (char 8712)
+[10:35:35]     Intento 2/3
+[10:36:04] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:36:04]     OK: 21 leyes recibidas
+[10:36:04]   ✓ 21 nuevas | 0 duplicadas | [███░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 102/1000 (10.2%)
+[10:36:06]   Lote 003 | 20 leyes | BD: 102/1000
+[10:36:06]     Intento 1/3
+[10:36:34] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:36:34]     OK: 23 leyes recibidas
+[10:36:34]   ✓ 23 nuevas | 0 duplicadas | [████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 125/1000 (12.5%)
+[10:36:36]   Lote 004 | 20 leyes | BD: 125/1000
+[10:36:36]     Intento 1/3
+[10:37:08] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:37:08]     OK: 20 leyes recibidas
+[10:37:08]   ✓ 20 nuevas | 0 duplicadas | [█████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 145/1000 (14.5%)
+[10:37:10]   Lote 005 | 20 leyes | BD: 145/1000
+[10:37:10]     Intento 1/3
+[10:37:38] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:37:38]     OK: 20 leyes recibidas
+[10:37:38]   ✓ 19 nuevas | 1 duplicadas | [██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 164/1000 (16.4%)
+[10:37:40]   Lote 006 | 20 leyes | BD: 164/1000
+[10:37:40]     Intento 1/3
+[10:38:13] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:38:13]     OK: 20 leyes recibidas
+[10:38:13]   ✓ 20 nuevas | 0 duplicadas | [██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 184/1000 (18.4%)
+[10:38:15]   Lote 007 | 20 leyes | BD: 184/1000
+[10:38:15]     Intento 1/3
+[10:38:46] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:38:46]     OK: 21 leyes recibidas
+[10:38:46]   ✓ 20 nuevas | 1 duplicadas | [███████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 204/1000 (20.4%)
+[10:38:48]   Lote 008 | 20 leyes | BD: 204/1000
+[10:38:48]     Intento 1/3
+[10:39:21] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:39:21]     OK: 25 leyes recibidas
+[10:39:21]   ✓ 23 nuevas | 2 duplicadas | [████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 227/1000 (22.7%)
+[10:39:23]   Lote 009 | 12 leyes | BD: 227/1000
+[10:39:23]     Intento 1/3
+[10:39:43] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:39:43]     OK: 12 leyes recibidas
+[10:39:43]   ✓ 12 nuevas | 0 duplicadas | [█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 239/1000 (23.9%)
+[10:39:43] 
+── america_del_norte  |  cuota: 120  |  pedimos: 138 ──
+[10:39:43]   Lote 010 | 20 leyes | BD: 239/1000
+[10:39:43]     Intento 1/3
+[10:40:12] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:40:12]     OK: 21 leyes recibidas
+[10:40:12]   ✓ 21 nuevas | 0 duplicadas | [█████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 260/1000 (26.0%)
+[10:40:14]   Lote 011 | 20 leyes | BD: 260/1000
+[10:40:14]     Intento 1/3
+[10:40:45] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:40:45]     OK: 20 leyes recibidas
+[10:40:45]   ✓ 13 nuevas | 7 duplicadas | [██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 273/1000 (27.3%)
+[10:40:47]   Lote 012 | 20 leyes | BD: 273/1000
+[10:40:47]     Intento 1/3
+[10:41:16] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:41:16]     OK: 20 leyes recibidas
+[10:41:16]   ✓ 12 nuevas | 8 duplicadas | [██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 285/1000 (28.5%)
+[10:41:18]   Lote 013 | 20 leyes | BD: 285/1000
+[10:41:18]     Intento 1/3
+[10:41:49] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:41:49]     OK: 21 leyes recibidas
+[10:41:49]   ✓ 13 nuevas | 8 duplicadas | [███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░] 298/1000 (29.8%)
+[10:41:51]   Lote 014 | 20 leyes | BD: 298/1000
+[10:41:51]     Intento 1/3
+[10:42:21] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:42:21]     OK: 23 leyes recibidas
+[10:42:21]   ✓ 19 nuevas | 4 duplicadas | [████████████░░░░░░░░░░░░░░░░░░░░░░░░░░] 317/1000 (31.7%)
+[10:42:23]   Lote 015 | 20 leyes | BD: 317/1000
+[10:42:23]     Intento 1/3
+[10:42:58] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:42:58]     OK: 21 leyes recibidas
+[10:42:58]   ✓ 17 nuevas | 4 duplicadas | [████████████░░░░░░░░░░░░░░░░░░░░░░░░░░] 334/1000 (33.4%)
+[10:43:00]   Lote 016 | 18 leyes | BD: 334/1000
+[10:43:00]     Intento 1/3
+[10:43:26] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:43:26]     OK: 18 leyes recibidas
+[10:43:26]   ✓ 17 nuevas | 1 duplicadas | [█████████████░░░░░░░░░░░░░░░░░░░░░░░░░] 351/1000 (35.1%)
+[10:43:26] 
+── america_latina  |  cuota: 120  |  pedimos: 138 ──
+[10:43:26]   Lote 017 | 20 leyes | BD: 351/1000
+[10:43:26]     Intento 1/3
+[10:43:55] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:43:55]     OK: 23 leyes recibidas
+[10:43:55]   ✓ 23 nuevas | 0 duplicadas | [██████████████░░░░░░░░░░░░░░░░░░░░░░░░] 374/1000 (37.4%)
+[10:43:57]   Lote 018 | 20 leyes | BD: 374/1000
+[10:43:57]     Intento 1/3
+[10:44:26] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:44:26]     OK: 22 leyes recibidas
+[10:44:26]   ✓ 22 nuevas | 0 duplicadas | [███████████████░░░░░░░░░░░░░░░░░░░░░░░] 396/1000 (39.6%)
+[10:44:28]   Lote 019 | 20 leyes | BD: 396/1000
+[10:44:28]     Intento 1/3
+[10:44:53] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:44:53]     OK: 20 leyes recibidas
+[10:44:53]   ✓ 20 nuevas | 0 duplicadas | [███████████████░░░░░░░░░░░░░░░░░░░░░░░] 416/1000 (41.6%)
+[10:44:55]   Lote 020 | 20 leyes | BD: 416/1000
+[10:44:55]     Intento 1/3
+[10:45:25] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:45:25]     OK: 21 leyes recibidas
+[10:45:25]   ✓ 21 nuevas | 0 duplicadas | [████████████████░░░░░░░░░░░░░░░░░░░░░░] 437/1000 (43.7%)
+[10:45:27]   Lote 021 | 20 leyes | BD: 437/1000
+[10:45:27]     Intento 1/3
+[10:45:52] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:45:52]     OK: 21 leyes recibidas
+[10:45:52]   ✓ 19 nuevas | 2 duplicadas | [█████████████████░░░░░░░░░░░░░░░░░░░░░] 456/1000 (45.6%)
+[10:45:54]   Lote 022 | 20 leyes | BD: 456/1000
+[10:45:54]     Intento 1/3
+[10:46:22] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:46:22]     OK: 22 leyes recibidas
+[10:46:22]   ✓ 20 nuevas | 2 duplicadas | [██████████████████░░░░░░░░░░░░░░░░░░░░] 476/1000 (47.6%)
+[10:46:24]   Lote 023 | 18 leyes | BD: 476/1000
+[10:46:24]     Intento 1/3
+[10:46:48] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:46:48]     OK: 18 leyes recibidas
+[10:46:48]   ✓ 17 nuevas | 1 duplicadas | [██████████████████░░░░░░░░░░░░░░░░░░░░] 493/1000 (49.3%)
+[10:46:48] 
+── asia_oriental  |  cuota: 100  |  pedimos: 115 ──
+[10:46:48]   Lote 024 | 20 leyes | BD: 493/1000
+[10:46:48]     Intento 1/3
+[10:47:17] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:47:17]     OK: 20 leyes recibidas
+[10:47:17]   ✓ 20 nuevas | 0 duplicadas | [███████████████████░░░░░░░░░░░░░░░░░░░] 513/1000 (51.3%)
+[10:47:19]   Lote 025 | 20 leyes | BD: 513/1000
+[10:47:19]     Intento 1/3
+[10:47:49] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:47:49]     OK: 21 leyes recibidas
+[10:47:49]   ✓ 20 nuevas | 1 duplicadas | [████████████████████░░░░░░░░░░░░░░░░░░] 533/1000 (53.3%)
+[10:47:51]   Lote 026 | 20 leyes | BD: 533/1000
+[10:47:51]     Intento 1/3
+[10:48:21] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:48:21]     OK: 21 leyes recibidas
+[10:48:21]   ✓ 18 nuevas | 3 duplicadas | [████████████████████░░░░░░░░░░░░░░░░░░] 551/1000 (55.1%)
+[10:48:23]   Lote 027 | 20 leyes | BD: 551/1000
+[10:48:23]     Intento 1/3
+[10:48:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:48:54]     OK: 21 leyes recibidas
+[10:48:54]   ✓ 18 nuevas | 3 duplicadas | [█████████████████████░░░░░░░░░░░░░░░░░] 569/1000 (56.9%)
+[10:48:56]   Lote 028 | 20 leyes | BD: 569/1000
+[10:48:56]     Intento 1/3
+[10:49:25] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:49:25]     OK: 20 leyes recibidas
+[10:49:25]   ✓ 16 nuevas | 4 duplicadas | [██████████████████████░░░░░░░░░░░░░░░░] 585/1000 (58.5%)
+[10:49:27]   Lote 029 | 15 leyes | BD: 585/1000
+[10:49:27]     Intento 1/3
+[10:49:48] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:49:48]     OK: 15 leyes recibidas
+[10:49:48]   ✓ 13 nuevas | 2 duplicadas | [██████████████████████░░░░░░░░░░░░░░░░] 598/1000 (59.8%)
+[10:49:48] 
+── europa_oriental  |  cuota: 90  |  pedimos: 103 ──
+[10:49:48]   Lote 030 | 20 leyes | BD: 598/1000
+[10:49:48]     Intento 1/3
+[10:50:22] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:50:22]     OK: 21 leyes recibidas
+[10:50:22]   ✓ 21 nuevas | 0 duplicadas | [███████████████████████░░░░░░░░░░░░░░░] 619/1000 (61.9%)
+[10:50:24]   Lote 031 | 20 leyes | BD: 619/1000
+[10:50:24]     Intento 1/3
+[10:50:55] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:50:55]     JSON invalido: Expecting value: line 138 column 27 (char 7150)
+[10:51:01]     Intento 2/3
+[10:51:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:51:28]     OK: 21 leyes recibidas
+[10:51:28]   ✓ 21 nuevas | 0 duplicadas | [████████████████████████░░░░░░░░░░░░░░] 640/1000 (64.0%)
+[10:51:30]   Lote 032 | 20 leyes | BD: 640/1000
+[10:51:30]     Intento 1/3
+[10:52:04] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:52:04]     OK: 20 leyes recibidas
+[10:52:04]   ✓ 20 nuevas | 0 duplicadas | [█████████████████████████░░░░░░░░░░░░░] 660/1000 (66.0%)
+[10:52:06]   Lote 033 | 20 leyes | BD: 660/1000
+[10:52:06]     Intento 1/3
+[10:52:35] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:52:35]     OK: 21 leyes recibidas
+[10:52:35]   ✓ 21 nuevas | 0 duplicadas | [█████████████████████████░░░░░░░░░░░░░] 681/1000 (68.1%)
+[10:52:37]   Lote 034 | 20 leyes | BD: 681/1000
+[10:52:37]     Intento 1/3
+[10:53:07] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:53:07]     OK: 21 leyes recibidas
+[10:53:07]   ✓ 21 nuevas | 0 duplicadas | [██████████████████████████░░░░░░░░░░░░] 702/1000 (70.2%)
+[10:53:09]   Lote 035 | 3 leyes | BD: 702/1000
+[10:53:09]     Intento 1/3
+[10:53:32] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:53:32]     OK: 12 leyes recibidas
+[10:53:32]   ✓ 12 nuevas | 0 duplicadas | [███████████████████████████░░░░░░░░░░░] 714/1000 (71.4%)
+[10:53:32] 
+── asia_meridional  |  cuota: 80  |  pedimos: 92 ──
+[10:53:32]   Lote 036 | 20 leyes | BD: 714/1000
+[10:53:32]     Intento 1/3
+[10:54:03] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:54:03]     OK: 21 leyes recibidas
+[10:54:03]   ✓ 21 nuevas | 0 duplicadas | [███████████████████████████░░░░░░░░░░░] 735/1000 (73.5%)
+[10:54:05]   Lote 037 | 20 leyes | BD: 735/1000
+[10:54:05]     Intento 1/3
+[10:54:35] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:54:35]     OK: 22 leyes recibidas
+[10:54:35]   ✓ 21 nuevas | 1 duplicadas | [████████████████████████████░░░░░░░░░░] 756/1000 (75.6%)
+[10:54:37]   Lote 038 | 20 leyes | BD: 756/1000
+[10:54:37]     Intento 1/3
+[10:55:04] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:55:04]     OK: 21 leyes recibidas
+[10:55:04]   ✓ 20 nuevas | 1 duplicadas | [█████████████████████████████░░░░░░░░░] 776/1000 (77.6%)
+[10:55:06]   Lote 039 | 20 leyes | BD: 776/1000
+[10:55:06]     Intento 1/3
+[10:55:30] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:55:30]     OK: 20 leyes recibidas
+[10:55:30]   ✓ 20 nuevas | 0 duplicadas | [██████████████████████████████░░░░░░░░] 796/1000 (79.6%)
+[10:55:32]   Lote 040 | 12 leyes | BD: 796/1000
+[10:55:32]     Intento 1/3
+[10:55:59] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:55:59]     OK: 13 leyes recibidas
+[10:55:59]   ✓ 12 nuevas | 1 duplicadas | [██████████████████████████████░░░░░░░░] 808/1000 (80.8%)
+[10:55:59] 
+── oriente_medio_africa_norte  |  cuota: 80  |  pedimos: 92 ──
+[10:55:59]   Lote 041 | 20 leyes | BD: 808/1000
+[10:55:59]     Intento 1/3
+[10:56:28] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:56:28]     OK: 22 leyes recibidas
+[10:56:28]   ✓ 22 nuevas | 0 duplicadas | [███████████████████████████████░░░░░░░] 830/1000 (83.0%)
+[10:56:30]   Lote 042 | 20 leyes | BD: 830/1000
+[10:56:30]     Intento 1/3
+[10:57:03] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:57:03]     OK: 23 leyes recibidas
+[10:57:03]   ✓ 23 nuevas | 0 duplicadas | [████████████████████████████████░░░░░░] 853/1000 (85.3%)
+[10:57:05]   Lote 043 | 20 leyes | BD: 853/1000
+[10:57:05]     Intento 1/3
+[10:57:36] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:57:36]     OK: 24 leyes recibidas
+[10:57:36]   ✓ 24 nuevas | 0 duplicadas | [█████████████████████████████████░░░░░] 877/1000 (87.7%)
+[10:57:38]   Lote 044 | 20 leyes | BD: 877/1000
+[10:57:38]     Intento 1/3
+[10:58:08] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:58:08]     OK: 21 leyes recibidas
+[10:58:08]   ✓ 20 nuevas | 1 duplicadas | [██████████████████████████████████░░░░] 897/1000 (89.7%)
+[10:58:10]   Lote 045 | 12 leyes | BD: 897/1000
+[10:58:10]     Intento 1/3
+[10:58:31] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:58:31]     OK: 13 leyes recibidas
+[10:58:31]   ✓ 13 nuevas | 0 duplicadas | [██████████████████████████████████░░░░] 910/1000 (91.0%)
+[10:58:31] 
+── africa_subsahariana  |  cuota: 80  |  pedimos: 92 ──
+[10:58:31]   Lote 046 | 20 leyes | BD: 910/1000
+[10:58:31]     Intento 1/3
+[10:58:59] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:58:59]     OK: 22 leyes recibidas
+[10:58:59]   ✓ 22 nuevas | 0 duplicadas | [███████████████████████████████████░░░] 932/1000 (93.2%)
+[10:59:01]   Lote 047 | 20 leyes | BD: 932/1000
+[10:59:01]     Intento 1/3
+[10:59:23] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:59:23]     OK: 20 leyes recibidas
+[10:59:23]   ✓ 16 nuevas | 4 duplicadas | [████████████████████████████████████░░] 948/1000 (94.8%)
+[10:59:25]   Lote 048 | 20 leyes | BD: 948/1000
+[10:59:25]     Intento 1/3
+[10:59:54] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[10:59:54]     OK: 22 leyes recibidas
+[10:59:54]   ✓ 16 nuevas | 6 duplicadas | [████████████████████████████████████░░] 964/1000 (96.4%)
+[10:59:56]   Lote 049 | 20 leyes | BD: 964/1000
+[10:59:56]     Intento 1/3
+[11:00:18] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[11:00:18]     OK: 20 leyes recibidas
+[11:00:18]   ✓ 20 nuevas | 0 duplicadas | [█████████████████████████████████████░] 984/1000 (98.4%)
+[11:00:20]   Lote 050 | 12 leyes | BD: 984/1000
+[11:00:20]     Intento 1/3
+[11:00:37] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[11:00:37]     OK: 13 leyes recibidas
+[11:00:37]   ✓ 9 nuevas | 4 duplicadas | [█████████████████████████████████████░] 993/1000 (99.3%)
+[11:00:37] 
+── organismos_supranacionales  |  cuota: 60  |  pedimos: 27 ──
+[11:00:37]   Lote 051 | 20 leyes | BD: 993/1000
+[11:00:37]     Intento 1/3
+[11:01:10] HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+[11:01:10]     OK: 21 leyes recibidas
+[11:01:10]   ✓ 21 nuevas | 0 duplicadas | [██████████████████████████████████████] 1014/1000 (100.0%)
+[11:01:12] Target alcanzado (1014). Saltando oceania.

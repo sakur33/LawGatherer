@@ -1,0 +1,54 @@
+[
+  {
+    "titulo": "Patient Protection and Affordable Care Act (Obamacare)",
+    "pais": "Estados Unidos",
+    "anio": 2010,
+    "partido_proponente": "Partido Demócrata",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Representantes",
+    "categoria_tematica": "sanidad",
+    "descripcion": "Reforma integral del sistema de salud estadounidense que expandió la cobertura médica a millones de personas sin seguro mediante la creación de mercados de seguros, expansión de Medicaid y prohibición de discriminación por condiciones preexistentes. Representó el mayor cambio en política sanitaria desde Medicare y Medicaid en 1965.",
+    "url_fuente": "https://www.congress.gov/bill/111th-congress/house-bill/3590"
+  },
+  {
+    "titulo": "Tax Cuts and Jobs Act of 2017",
+    "pais": "Estados Unidos",
+    "anio": 2017,
+    "partido_proponente": "Partido Republicano",
+    "espectro_politico": "derecha",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Representantes",
+    "categoria_tematica": "fiscal",
+    "descripcion": "Mayor reforma fiscal en Estados Unidos desde 1986, redujo la tasa del impuesto corporativo del 35% al 21% y modificó los tramos del impuesto sobre la renta individual. Se estimó un costo de 1.5 billones de dólares en una década, generando debate sobre su impacto en el déficit federal.",
+    "url_fuente": "https://www.congress.gov/bill/115th-congress/house-bill/1"
+  },
+  {
+    "titulo": "Deferred Action for Childhood Arrivals (DACA)",
+    "pais": "Estados Unidos",
+    "anio": 2012,
+    "partido_proponente": "Partido Demócrata",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Poder Ejecutivo",
+    "categoria_tematica": "migracion",
+    "descripcion": "Acción ejecutiva del presidente Obama que otorgó protección temporal contra la deportación y permisos de trabajo a jóvenes indocumentados llegados a EE.UU. siendo menores. Benefició a aproximadamente 800,000 personas conocidas como 'Dreamers', aunque su estatus legal ha sido impugnado repetidamente.",
+    "url_fuente": "https://www.uscis.gov/DACA"
+  },
+  {
+    "titulo": "Dodd-Frank Wall Street Reform and Consumer Protection Act",
+    "pais": "Estados Unidos",
+    "anio": 2010,
+    "partido_proponente": "Partido Demócrata",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Cámara de Representantes",
+    "categoria_tematica": "comercio",
+    "descripcion": "Respuesta legislativa a la crisis financiera de 2008 que estableció nuevas regulaciones para el sector financiero, creó la Oficina de Protección Financiera del Consumidor y estableció mecanismos para evitar rescates bancarios futuros. Fue parcialmente debilitada por legislación posterior en 2018.",
+    "url_fuente": "https://www.congress.gov/bill/111th-congress/house-bill/4173"
+  },
+  {
+    "titulo": "CHIPS and Science Act",
+    "pais": "Estados Unidos",
+    "anio": 2022,
+    "partido_proponente": "Pa

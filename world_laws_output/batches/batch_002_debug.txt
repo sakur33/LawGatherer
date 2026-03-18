@@ -1,0 +1,59 @@
+[
+  {
+    "titulo": "Gesetz zur Einführung des Mindestlohns (MiLoG)",
+    "pais": "Alemania",
+    "anio": 2014,
+    "partido_proponente": "SPD",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Bundestag",
+    "categoria_tematica": "laboral",
+    "descripcion": "Estableció por primera vez un salario mínimo legal en Alemania de 8,50€ por hora. La ley representó un cambio histórico en la política laboral alemana, tradicionalmente basada en la negociación colectiva sectorial.",
+    "url_fuente": "https://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl114s1348.pdf"
+  },
+  {
+    "titulo": "Loi relative à la transition énergétique pour la croissance verte",
+    "pais": "Francia",
+    "anio": 2015,
+    "partido_proponente": "PS",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Assemblée nationale",
+    "categoria_tematica": "energia",
+    "descripcion": "Fijó objetivos ambiciosos de reducción de emisiones de CO2 y consumo energético, limitando la energía nuclear al 50% de la producción eléctrica. Estableció el marco para el desarrollo de energías renovables y la renovación térmica de edificios.",
+    "url_fuente": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000031044385"
+  },
+  {
+    "titulo": "Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres",
+    "pais": "España",
+    "anio": 2007,
+    "partido_proponente": "PSOE",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Congreso de los Diputados",
+    "categoria_tematica": "social",
+    "descripcion": "Introdujo medidas para combatir la discriminación de género en el ámbito laboral, político y social. Estableció la obligatoriedad de planes de igualdad en empresas y la paridad en listas electorales.",
+    "url_fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+  },
+  {
+    "titulo": "Climate Change Act 2008",
+    "pais": "Reino Unido",
+    "anio": 2008,
+    "partido_proponente": "Labour Party",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "House of Commons",
+    "categoria_tematica": "ambiental",
+    "descripcion": "Primera ley en el mundo que estableció objetivos legalmente vinculantes de reducción de emisiones de gases de efecto invernadero. Creó el Comité de Cambio Climático como órgano asesor independiente.",
+    "url_fuente": "https://www.legislation.gov.uk/ukpga/2008/27/contents"
+  },
+  {
+    "titulo": "Legge 76/2016 - Unioni civili (Legge Cirinnà)",
+    "pais": "Italia",
+    "anio": 2016,
+    "partido_proponente": "PD",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Senato della Repubblica",
+    "categoria_tematica": "social",
+    "descripcion": "Reconoció por primera vez las uniones civiles entre personas del mismo sexo en Italia, otorgando derechos similares al matrimonio. También reguló las convivencias de hecho para pareja

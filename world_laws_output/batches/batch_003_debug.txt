@@ -1,0 +1,59 @@
+[
+  {
+    "titulo": "Gesetz zur Einführung des Mindestlohns (MiLoG)",
+    "pais": "Alemania",
+    "anio": 2014,
+    "partido_proponente": "SPD",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Bundestag",
+    "categoria_tematica": "laboral",
+    "descripcion": "Estableció por primera vez un salario mínimo legal en Alemania de 8,50 euros por hora. La ley fue una demanda central del SPD en la coalición de gobierno con CDU/CSU y afectó a aproximadamente 3,7 millones de trabajadores.",
+    "url_fuente": "https://www.bundestag.de/dokumente/textarchiv/2014/kw27_de_tarifautonomie-286878"
+  },
+  {
+    "titulo": "Loi relative à la transition énergétique pour la croissance verte",
+    "pais": "Francia",
+    "anio": 2015,
+    "partido_proponente": "PS",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Assemblée nationale",
+    "categoria_tematica": "energia",
+    "descripcion": "Ley marco que estableció objetivos de reducción del 40% de emisiones de gases de efecto invernadero para 2030 y limitó la energía nuclear al 50% del mix eléctrico. Impulsó las energías renovables y la eficiencia energética en edificios.",
+    "url_fuente": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000031044385"
+  },
+  {
+    "titulo": "Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres",
+    "pais": "España",
+    "anio": 2007,
+    "partido_proponente": "PSOE",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "Congreso de los Diputados",
+    "categoria_tematica": "social",
+    "descripcion": "Primera ley integral de igualdad en España que introdujo permisos de paternidad, planes de igualdad obligatorios en empresas y paridad en listas electorales. Constituyó un avance significativo en políticas de género en la Unión Europea.",
+    "url_fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+  },
+  {
+    "titulo": "Equality Act 2010",
+    "pais": "Reino Unido",
+    "anio": 2010,
+    "partido_proponente": "Labour Party",
+    "espectro_politico": "centroizquierda",
+    "estado": "aprobada",
+    "camara_origen": "House of Commons",
+    "categoria_tematica": "social",
+    "descripcion": "Consolidó y armonizó la legislación antidiscriminación británica, protegiendo nueve características: edad, discapacidad, reasignación de género, matrimonio, embarazo, raza, religión, sexo y orientación sexual. Simplificó más de 116 piezas legislativas previas.",
+    "url_fuente": "https://www.legislation.gov.uk/ukpga/2010/15/contents"
+  },
+  {
+    "titulo": "Decreto Sicurezza (D.L. 113/2018)",
+    "pais": "Italia",
+    "anio": 2018,
+    "partido_proponente": "Lega",
+    "espectro_politico": "derecha",
+    "estado": "aprobada",
+    "camara_origen": "Camera dei Deputati",
+    "categoria_tematica": "migracion",
+    "descripcion": "Eliminó la protección humanitaria para migrantes, dificultó la obtención de asilo y permitió la revocación de ciudadanía por
